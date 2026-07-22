@@ -9,8 +9,6 @@
 #import "../cover-page.typ": cover-page;
 #cover-page(title: "Bylaws");
 
-
-
 = Hello
 
 This is a redraft of MathSoc's constitution.
